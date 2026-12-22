@@ -14,7 +14,7 @@ def test_make_cards_success():
     res = service.make_cards("課堂筆記", "基礎", make_fake_ask(SAMPLE_REPLY))
     assert res["ok"] is True
     # 故意寫錯：實際產生 3 張，先寫 2 讓 CI 亮紅燈
-    assert len(res["cards"]) == 2
+    assert len(res["cards"]) == 3
 
 
 @pytest.mark.parametrize("notes", [None, "", "   "])
