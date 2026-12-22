@@ -21,4 +21,4 @@ def test_make_cards_ai_error():
     res = service.make_cards("課堂筆記", "進階", broken_ask)
     assert res["ok"] is False
     # 故意寫錯：實際訊息是「AI 暫時無法回應，請稍後再試。」
-    assert res["message"] == "系統當掉了"
+    assert res["message"] == "AI 暫時無法回應，請稍後再試。"
