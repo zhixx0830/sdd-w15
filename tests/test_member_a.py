@@ -13,4 +13,4 @@ def test_build_prompt_contains_info():
 def test_build_prompt_custom_count():
     prompt = service.build_prompt("課堂筆記", "入門", n=5)
     # 故意寫錯：實際是 5，先寫 99 讓 CI 亮紅燈
-    assert "99" in prompt
+    assert "5" in prompt
